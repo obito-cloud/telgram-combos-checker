@@ -1,0 +1,9 @@
+.env
+*.pyc
+__pycache__/
+hits_*.txt
+combo_*.txt
+bot_stats.json
+venv/
+*.log
+.DS_Store
